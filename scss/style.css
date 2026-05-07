@@ -1,0 +1,730 @@
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
+}
+.container {
+  max-width: 100%;
+}
+.container header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container header .header-content {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.container header .header-content p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.container header .header-content i {
+  display: none;
+}
+.container .card-1 {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 80px;
+}
+.container .card-1 .card-1_content h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #4C5866;
+}
+.container .card-1 .card-1_content p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #85859B;
+}
+.container .card-1 .card-1_content button {
+  width: 255px;
+  height: 70px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #7875FE;
+  background-color: transparent;
+  border: 2px solid #7875FE;
+}
+.container .card-2 {
+  padding: 80px 20px;
+  margin: 0 auto;
+  border-top: 1px solid #ddd;
+  background: #EBEBEB;
+}
+.container .card-2 .card-2-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+.container .card-2 .card-2-content .card-2-conbox {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  border-top: 1px solid #ddd;
+  padding-top: 30px;
+}
+.container .card-2 .card-2-content .card-2-conbox p {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #666666;
+}
+.container .card-2 .card-2-content .card-2-conbox span {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  color: #85859B;
+}
+.container .card-2 .card-2_child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  margin: o auto;
+}
+.container .card-2 .card-2_right h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #666666;
+}
+.container .card-2 .card-2_right p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 170%;
+  letter-spacing: 0%;
+  color: #85859B;
+}
+.container .card-3 {
+  padding: 50px;
+}
+.container .card-3 .card-3_content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 15px;
+}
+.container .card-3 .card-3_content .card-3_conbox {
+  display: flex;
+  flex-direction: column;
+}
+.container .card-3 .card-3_content .card-3_conbox h2 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #666666;
+}
+.container .card-3 .card-3_content .card-3_conbox p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #B5B5BD;
+}
+.container .card-3 .card-3_content .card-3_conbox span {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 170%;
+  letter-spacing: 0%;
+  color: #85859B;
+}
+.container .card-3 .card-3_content .card-3_conbox a {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #7875FE;
+  margin-top: 30px;
+}
+.container .card-3 .card-3_content .card-3_conbox img {
+  width: 255px;
+  height: 180px;
+}
+.container .card-4 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 70px opx;
+  color: #EBEBEB;
+}
+.container .card-5 {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 80px;
+  padding: 80px;
+  gap: 70px;
+}
+.container .card-5 .card-5_content {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.container .card-5 .card-5_content h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #666666;
+}
+.container .card-5 .card-5_content p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 170%;
+  letter-spacing: 0%;
+  color: #85859B;
+}
+.container .card-5 .card-5_content button {
+  width: 255px;
+  height: 70px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  background-color: transparent;
+  border: 1px solid #7875FE;
+  color: #7875FE;
+}
+.container .card-5 .card-5_img {
+  width: 70%;
+}
+.container footer {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #4C5866;
+}
+@media (max-width: 576px) {
+  .container header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+  }
+  .container header .header-content {
+    display: none;
+  }
+  .container header .header-content p {
+    display: none;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 80%;
+    letter-spacing: 0%;
+  }
+  .container header i {
+    display: block;
+  }
+  .container .card-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+  }
+  .container .card-1 .card-1_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+  }
+  .container .card-1 .card-1_content h1 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #4C5866;
+  }
+  .container .card-1 .card-1_content p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-1 .card-1_content button {
+    width: 144px;
+    height: 50px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: transparent;
+    border: 1px solid #7875FE;
+    color: #7875FE;
+  }
+  .container .card-1 .card-1_img img {
+    display: none;
+    width: 70%;
+  }
+  .container .card-2 {
+    padding: 80px 20px;
+    margin: 0 auto;
+    border-top: 1px solid #ddd;
+    background: #EBEBEB;
+  }
+  .container .card-2 .card-2-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 80px;
+  }
+  .container .card-2 .card-2-content .card-2-conbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #ddd;
+    padding-top: 30px;
+  }
+  .container .card-2 .card-2-content .card-2-conbox p {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-2 .card-2-content .card-2-conbox span {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-2 .card-2_child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+  }
+  .container .card-2 .card-2_child .card-2_left img {
+    width: 90%;
+  }
+  .container .card-2 .card-2_child .card-2_right h1 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-2 .card-2_child .card-2_right p {
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-3 {
+    padding: 40px;
+  }
+  .container .card-3 .card-3_content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .container .card-3 .card-3_content .card-3_conbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .container .card-3 .card-3_content .card-3_conbox img {
+    width: 290px;
+    height: 180px;
+  }
+  .container .card-3 .card-3_content h2 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #666666;
+  }
+  .container .card-3 .card-3_content p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #B5B5BD;
+  }
+  .container .card-3 .card-3_content span {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-3 .card-3_content a {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #7875FE;
+    margin-top: 30px;
+  }
+  .container .card-4 {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 70px 0;
+    background-color: #EBEBEB;
+  }
+  .container .card-5 {
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+    justify-content: center;
+    margin-top: 80px;
+    padding: 80px;
+  }
+  .container .card-5 .card-5_content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+  }
+  .container .card-5 .card-5_content h1 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #666666;
+  }
+  .container .card-5 .card-5_content p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-5 .card-5_content button {
+    width: 144px;
+    height: 50px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: transparent;
+    border: 1px solid #7875FE;
+    color: #7875FE;
+  }
+  .container .card-5 .card-5_img img {
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+  }
+  .container footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #4C5866;
+  }
+}
+@media (min-width: 576.1px) and (max-width: 768px) {
+  .container header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+  }
+  .container header .header-content {
+    display: none;
+  }
+  .container header .header-content p {
+    display: none;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 80%;
+    letter-spacing: 0%;
+  }
+  .container header i {
+    display: block;
+  }
+  .container .card-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+  }
+  .container .card-1 .card-1-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+  }
+  .container .card-1 .card-1-content h1 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #4C5866;
+  }
+  .container .card-1 .card-1-content p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-1 .card-1-content button {
+    width: 144px;
+    height: 50px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: transparent;
+    border: 1px solid #7875FE;
+    color: #7875FE;
+  }
+  .container .card-1 .card-1-img img {
+    display: none;
+    width: 70%;
+  }
+  .container .card-2 {
+    padding: 80px 20px;
+    margin: 0 auto;
+    border-top: 1px solid #ddd;
+    background: #EBEBEB;
+  }
+  .container .card-2 .card-2-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 80px;
+  }
+  .container .card-2 .card-2-content .card-2-conbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #ddd;
+    padding-top: 30px;
+  }
+  .container .card-2 .card-2-content .card-2-conbox p {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-2 .card-2-content .card-2-conbox span {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-2 .card-2_child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+  }
+  .container .card-2 .card-2_child .card-2_left img {
+    width: 90%;
+  }
+  .container .card-2 .card-2_child .card-2_right h1 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-2 .card-2_child .card-2_right p {
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-3 {
+    padding: 40px;
+  }
+  .container .card-3 .card-3_content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .container .card-3 .card-3_content .card-3_conbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .container .card-3 .card-3_content .card-3_conbox img {
+    width: 290px;
+    height: 180px;
+  }
+  .container .card-3 .card-3_content h2 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #666666;
+  }
+  .container .card-3 .card-3_content p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #B5B5BD;
+  }
+  .container .card-3 .card-3_content span {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-3 .card-3_content a {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #7875FE;
+    margin-top: 30px;
+  }
+  .container .card-4 {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 70px 0;
+    background-color: #EBEBEB;
+  }
+  .container .card-5 {
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+    justify-content: center;
+    margin-top: 80px;
+    padding: 80px;
+  }
+  .container .card-5 .card-5_content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+  }
+  .container .card-5 .card-5_content h1 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #666666;
+  }
+  .container .card-5 .card-5_content p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    color: #85859B;
+  }
+  .container .card-5 .card-5_content button {
+    width: 144px;
+    height: 50px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: transparent;
+    border: 1px solid #7875FE;
+    color: #7875FE;
+  }
+  .container .card-5 .card-5_img img {
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+  }
+  .container footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #4C5866;
+  }
+}/*# sourceMappingURL=style.css.map */
